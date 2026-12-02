@@ -2,7 +2,7 @@
 PAIN EsoLang
 ====================================
 
-**Pain** is an Esoteric Language, created by me. It is inspired by Brainf*ck. I created this project cause I was bored, and need something to do. Also I had the fun though of doing it in pure x86_64 asm (not as bad as I though it would be).
+**Pain** is an Esoteric Language, created by me. It is inspired by Brainf*ck. I created this project cause I was bored, and need something to do. Also I had the fun though of doing it in pure x86_64 asm (not as bad as I though it would be). Updated `C Version <https://github.com/MasterDragon863/pain-eso-lang-c-interpreter>`_ has been created
 
 Every instruction in this language works like this::
 
